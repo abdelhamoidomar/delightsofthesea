@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delights of the Sea — Exportation de crabes</title>
-<meta name="description" content="Delights of the Sea — Exportation de crabes de qualité supérieure. Crab export company.">
+<title>Delights of the Sea — Crabe bleu de Tunisie | Exportation</title>
+<meta name="description" content="Delights of the Sea — Exportateur tunisien de crabe bleu (Portunus segnis) : entier, coupé, nettoyé, cuit, chair. Tunisian blue swimming crab exporter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -29,6 +29,7 @@
   html[lang="ar"]{ --head:'Cairo', 'Segoe UI', Tahoma, sans-serif; --body:'Cairo', 'Segoe UI', Tahoma, sans-serif; }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
+  html,body{overflow-x:hidden}
   body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
   .container{width:min(1180px,92%);margin-inline:auto}
@@ -144,6 +145,42 @@
   .prod p{color:var(--muted);font-size:.94rem;flex:1}
   .tag{display:inline-block;margin-top:16px;font-size:.78rem;font-weight:600;color:var(--sea);background:var(--foam);padding:5px 12px;border-radius:999px;align-self:flex-start}
 
+
+  .prod-grid{grid-template-columns:repeat(3,1fr)}
+  .p5 .prod-top{background:linear-gradient(140deg,#0b7f86,#075e66)}
+  .p6 .prod-top{background:linear-gradient(140deg,#7a4cc2,#4f2d8e)}
+  .pcode{position:absolute;z-index:1;bottom:12px;inset-inline-start:14px;font:700 .72rem var(--body);letter-spacing:1.5px;color:#fff;background:rgba(0,0,0,.22);padding:4px 10px;border-radius:999px;direction:ltr}
+  .specs{background:#fff}
+  .specs-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:start}
+  .h2{font-size:clamp(1.9rem,3.4vw,2.6rem);color:var(--navy);margin-bottom:16px}
+  .muted{color:var(--muted);font-size:1.04rem}
+  .species{display:flex;align-items:center;gap:16px;margin:28px 0;padding:18px 20px;border-radius:16px;background:var(--sand)}
+  .species-ico{width:58px;height:58px;border-radius:14px;background:#fff;color:var(--coral);display:grid;place-items:center;flex:none}
+  .species-ico svg{width:40px;height:40px}
+  .species em{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.25rem;color:var(--navy);font-weight:700;direction:ltr;text-align:start}
+  .species span{color:var(--muted);font-size:.95rem}
+  .sizes-label{display:block;font-weight:700;color:var(--navy);margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;direction:ltr}
+  .chips b{background:var(--foam);color:var(--sea);padding:8px 16px;border-radius:999px;font-weight:600;font-size:.92rem}
+  .spec-table{width:100%;border-collapse:separate;border-spacing:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #edf2f5}
+  .spec-table th,.spec-table td{padding:16px 20px;text-align:start;border-bottom:1px solid #eef3f6;font-size:.96rem;vertical-align:top}
+  .spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:0}
+  .spec-table th{width:38%;background:var(--navy);color:#fff;font-weight:600}
+  .spec-table tr:nth-child(even) td{background:#f9fbfc}
+  .spec-note{font-size:.85rem;color:var(--muted);margin-top:14px}
+  .markets{background:var(--sand)}
+  .mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .mk{background:#fff;border-radius:var(--radius);padding:30px 26px;box-shadow:0 8px 24px rgba(6,36,58,.07);transition:transform .25s;border-top:4px solid var(--coral)}
+  .mk:nth-child(2){border-top-color:var(--sea)}.mk:nth-child(3){border-top-color:var(--gold)}.mk:nth-child(4){border-top-color:#0b7f86}
+  .mk:hover{transform:translateY(-6px)}
+  .mk-flag{font-size:1.9rem;margin-bottom:12px;letter-spacing:4px}
+  .mk h3{font-family:var(--body);font-size:1.12rem;color:var(--navy);margin-bottom:8px;font-weight:700}
+  html[lang="ar"] .mk h3{font-family:var(--head)}
+  .mk p{color:var(--muted);font-size:.93rem}
+  @media (max-width:1020px){.prod-grid{grid-template-columns:repeat(2,1fr)}.mk-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:880px){.specs-grid{grid-template-columns:1fr}}
+  @media (max-width:560px){.prod-grid,.mk-grid{grid-template-columns:1fr}.spec-table th{width:42%}}
+
   /* Process */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;position:relative}
   .steps::before{content:"";position:absolute;top:38px;inset-inline:12% 12%;height:2px;background:repeating-linear-gradient(90deg,var(--sea) 0 10px,transparent 10px 18px);opacity:.35}
@@ -258,7 +295,8 @@
     <ul class="menu" id="menu">
       <li><a href="#about" data-i18n="nav_about">À propos</a></li>
       <li><a href="#products" data-i18n="nav_products">Produits</a></li>
-      <li><a href="#process" data-i18n="nav_process">Processus</a></li>
+      <li><a href="#specs" data-i18n="nav_specs">Spécifications</a></li>
+      <li><a href="#markets" data-i18n="nav_markets">Marchés</a></li>
       <li><a href="#quality" data-i18n="nav_quality">Qualité</a></li>
       <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
     </ul>
@@ -406,27 +444,75 @@
 <section class="products" id="products">
   <div class="container">
     <div class="sec-head reveal">
-      <span class="kicker" data-i18n="prod_k">Nos produits</span>
-      <h2 data-i18n="prod_t">Des crabes de qualité, sous toutes leurs formes</h2>
-      <p data-i18n="prod_p">Nous adaptons nos produits et nos emballages aux besoins de nos clients importateurs et distributeurs.</p>
+      <span class="kicker" data-i18n="prod_k"></span>
+      <h2 data-i18n="prod_t"></h2>
+      <p data-i18n="prod_p"></p>
     </div>
     <div class="prod-grid">
       <article class="prod p1 reveal">
-        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="58" rx="22" ry="15"/><path d="M28 54c-10-3-15-12-12-20 4 4 9 4 12 0 3 7 3 13 0 20zM72 54c10-3 15-12 12-20-4 4-9 4-12 0-3 7-3 13 0 20z"/><path d="M30 64l-10 6M32 70l-8 10M70 64l10 6M68 70l8 10"/><circle cx="44" cy="46" r="2"/><circle cx="56" cy="46" r="2"/><path d="M14 18c4-4 8 4 12 0M74 18c4-4 8 4 12 0" opacity=".7"/></svg></div>
-        <div class="prod-body"><h3 data-i18n="p1_t">Crabe vivant</h3><p data-i18n="p1_d">Crabes sélectionnés et expédiés vivants dans des conditions optimales de transport.</p><span class="tag" data-i18n="p1_tag">Frais</span></div>
+        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="58" rx="22" ry="15"/><path d="M28 54c-10-3-15-12-12-20 4 4 9 4 12 0 3 7 3 13 0 20zM72 54c10-3 15-12 12-20-4 4-9 4-12 0-3 7-3 13 0 20z"/><path d="M30 64l-10 6M32 70l-8 10M70 64l10 6M68 70l8 10"/><circle cx="44" cy="46" r="2"/><circle cx="56" cy="46" r="2"/><path d="M50 14v8M42 18l8-6 8 6" opacity=".7"/><path d="M50 10v80M15 30l70 40M85 30L15 70" opacity="0"/></svg><span class="pcode" data-i18n="p1_code"></span></div>
+        <div class="prod-body"><h3 data-i18n="p1_t"></h3><p data-i18n="p1_d"></p><span class="tag" data-i18n="p1_tag"></span></div>
       </article>
       <article class="prod p2 reveal">
-        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 10v80M15 30l70 40M85 30L15 70"/><path d="M42 16l8 8 8-8M42 84l8-8 8 8M18 40l11-2-3-11M82 60l-11 2 3 11M82 40l-11-2 3-11M18 60l11 2-3 11"/></svg></div>
-        <div class="prod-body"><h3 data-i18n="p2_t">Crabe entier congelé</h3><p data-i18n="p2_d">Congélation rapide pour préserver la saveur, la texture et la qualité nutritionnelle.</p><span class="tag" data-i18n="p2_tag">Congelé</span></div>
+        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="58" rx="22" ry="15"/><path d="M28 54c-10-3-15-12-12-20 4 4 9 4 12 0 3 7 3 13 0 20zM72 54c10-3 15-12 12-20-4 4-9 4-12 0-3 7-3 13 0 20z"/><path d="M30 64l-10 6M32 70l-8 10M70 64l10 6M68 70l8 10"/><circle cx="44" cy="46" r="2"/><circle cx="56" cy="46" r="2"/><path d="M50 30v56" stroke-dasharray="4 5"/></svg><span class="pcode" data-i18n="p2_code"></span></div>
+        <div class="prod-body"><h3 data-i18n="p2_t"></h3><p data-i18n="p2_d"></p><span class="tag" data-i18n="p2_tag"></span></div>
       </article>
       <article class="prod p3 reveal">
-        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 78C22 76 12 46 28 26c5 12 14 18 24 16-6-10-4-20 4-26 12 18 10 48-6 62z"/><path d="M32 32c5 9 12 12 20 10"/></svg></div>
-        <div class="prod-body"><h3 data-i18n="p3_t">Pinces & sections</h3><p data-i18n="p3_d">Crabe découpé en sections et pinces, prêt pour la transformation ou la restauration.</p><span class="tag" data-i18n="p3_tag">Découpé</span></div>
+        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="58" rx="22" ry="15"/><path d="M30 64l-10 6M32 70l-8 10M70 64l10 6M68 70l8 10"/><path d="M40 56l6 6 14-14"/></svg><span class="pcode" data-i18n="p3_code"></span></div>
+        <div class="prod-body"><h3 data-i18n="p3_t"></h3><p data-i18n="p3_d"></p><span class="tag" data-i18n="p3_tag"></span></div>
       </article>
       <article class="prod p4 reveal">
-        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="34" width="64" height="46" rx="6"/><path d="M18 48h64M40 34V22h20v12"/><path d="M34 62h32M34 70h20"/></svg></div>
-        <div class="prod-body"><h3 data-i18n="p4_t">Conditionnement sur mesure</h3><p data-i18n="p4_d">Calibres, poids et emballages personnalisés selon votre cahier des charges.</p><span class="tag" data-i18n="p4_tag">Sur demande</span></div>
+        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 44h56l-6 34a6 6 0 0 1-6 5H34a6 6 0 0 1-6-5z"/><path d="M18 44h64"/><path d="M38 34c0-6 6-6 6-12M50 34c0-6 6-6 6-12M62 34c0-6 6-6 6-12" opacity=".8"/></svg><span class="pcode" data-i18n="p4_code"></span></div>
+        <div class="prod-body"><h3 data-i18n="p4_t"></h3><p data-i18n="p4_d"></p><span class="tag" data-i18n="p4_tag"></span></div>
       </article>
+      <article class="prod p5 reveal">
+        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="40" width="52" height="38" rx="8"/><path d="M24 52h52"/><path d="M34 64c4-4 8 4 12 0s8 4 12 0 6-2 8 0"/></svg><span class="pcode" data-i18n="p5_code"></span></div>
+        <div class="prod-body"><h3 data-i18n="p5_t"></h3><p data-i18n="p5_d"></p><span class="tag" data-i18n="p5_tag"></span></div>
+      </article>
+      <article class="prod p6 reveal">
+        <div class="prod-top"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 78C22 76 12 46 28 26c5 12 14 18 24 16-6-10-4-20 4-26 12 18 10 48-6 62z"/><path d="M32 32c5 9 12 12 20 10"/></svg><span class="pcode" data-i18n="p6_code"></span></div>
+        <div class="prod-body"><h3 data-i18n="p6_t"></h3><p data-i18n="p6_d"></p><span class="tag" data-i18n="p6_tag"></span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPECS ================= -->
+<section id="specs" class="specs">
+  <div class="container specs-grid">
+    <div class="reveal">
+      <span class="kicker" data-i18n="spec_k"></span>
+      <h2 class="h2" data-i18n="spec_t"></h2>
+      <p class="muted" data-i18n="spec_p"></p>
+      <div class="species">
+        <div class="species-ico"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="58" rx="22" ry="15"/><path d="M28 54c-10-3-15-12-12-20 4 4 9 4 12 0 3 7 3 13 0 20zM72 54c10-3 15-12 12-20-4 4-9 4-12 0-3 7-3 13 0 20z"/><path d="M30 64l-10 6M32 70l-8 10M70 64l10 6M68 70l8 10"/><circle cx="44" cy="46" r="2"/><circle cx="56" cy="46" r="2"/></svg></div>
+        <div><em>Portunus segnis</em><span data-i18n="spec_species"></span></div>
+      </div>
+      <div class="sizes">
+        <span class="sizes-label" data-i18n="spec_sizes"></span>
+        <div class="chips"><b>50–80 g</b><b>80–100 g</b><b>100–150 g</b><b>150–200 g</b><b>200 g +</b></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <table class="spec-table"><tr><th data-i18n="sp1_k"></th><td data-i18n="sp1_v"></td></tr><tr><th data-i18n="sp2_k"></th><td data-i18n="sp2_v"></td></tr><tr><th data-i18n="sp3_k"></th><td data-i18n="sp3_v"></td></tr><tr><th data-i18n="sp4_k"></th><td data-i18n="sp4_v"></td></tr><tr><th data-i18n="sp5_k"></th><td data-i18n="sp5_v"></td></tr><tr><th data-i18n="sp6_k"></th><td data-i18n="sp6_v"></td></tr><tr><th data-i18n="sp7_k"></th><td data-i18n="sp7_v"></td></tr></table>
+      <p class="spec-note" data-i18n="spec_note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARKETS ================= -->
+<section id="markets" class="markets">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="mk_k"></span>
+      <h2 data-i18n="mk_t"></h2>
+      <p data-i18n="mk_p"></p>
+    </div>
+    <div class="mk-grid">
+        <div class="mk reveal"><div class="mk-flag" data-i18n="m1_f"></div><h3 data-i18n="m1_t"></h3><p data-i18n="m1_d"></p></div>
+        <div class="mk reveal"><div class="mk-flag" data-i18n="m2_f"></div><h3 data-i18n="m2_t"></h3><p data-i18n="m2_d"></p></div>
+        <div class="mk reveal"><div class="mk-flag" data-i18n="m3_f"></div><h3 data-i18n="m3_t"></h3><p data-i18n="m3_d"></p></div>
+        <div class="mk reveal"><div class="mk-flag" data-i18n="m4_f"></div><h3 data-i18n="m4_t"></h3><p data-i18n="m4_d"></p></div>
     </div>
   </div>
 </section>
@@ -535,10 +621,12 @@
         </div>
         <div class="field"><label for="fp" data-i18n="f_product">Produit souhaité</label>
           <select id="fp">
-            <option data-i18n="p1_t">Crabe vivant</option>
-            <option data-i18n="p2_t">Crabe entier congelé</option>
-            <option data-i18n="p3_t">Pinces & sections</option>
-            <option data-i18n="p4_t">Conditionnement sur mesure</option>
+            <option data-i18n="p1_t"></option>
+            <option data-i18n="p2_t"></option>
+            <option data-i18n="p3_t"></option>
+            <option data-i18n="p4_t"></option>
+            <option data-i18n="p5_t"></option>
+            <option data-i18n="p6_t"></option>
           </select>
         </div>
         <div class="field"><label for="fm" data-i18n="f_msg">Message (quantités, destination…)</label><textarea id="fm"></textarea></div>
@@ -566,6 +654,7 @@
         <ul>
           <li><a href="#about" data-i18n="nav_about">À propos</a></li>
           <li><a href="#products" data-i18n="nav_products">Produits</a></li>
+          <li><a href="#specs" data-i18n="nav_specs">Spécifications</a></li>
           <li><a href="#quality" data-i18n="nav_quality">Qualité</a></li>
           <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
         </ul>
@@ -725,6 +814,119 @@ const T = {
   }
 };
 
+/* ---- Extended content ---- */
+Object.assign(T.fr,{
+  brand_sub:"Crabe bleu de Tunisie",
+  nav_specs:"Spécifications",nav_markets:"Marchés",
+  hero_tag:"Crabe bleu de Tunisie · Portunus segnis",
+  hero_title:"Le crabe bleu de Méditerranée, <span>livré au monde</span>",
+  hero_lead:"Delights of the Sea sélectionne, transforme et exporte le crabe bleu sauvage des côtes tunisiennes — entier, coupé, cuit ou en chair — dans le respect strict de la chaîne du froid et des normes internationales.",
+  hl3_t:"Export par conteneur",hl3_d:"Expédition en conteneurs frigorifiques vers l'Asie, l'Amérique, l'Europe et le Moyen-Orient.",
+  about_badge:"Crabe sauvage · Côtes tunisiennes",
+  about_p1:"Delights of the Sea est une entreprise tunisienne spécialisée dans la transformation et l'exportation du crabe bleu nageur (Portunus segnis). Nous travaillons avec des pêcheurs locaux pour offrir à nos partenaires internationaux un produit sauvage, sain et rigoureusement sélectionné.",
+  prod_t:"Le crabe bleu sous toutes ses formes",
+  prod_p:"Une gamme complète de produits congelés et frais, préparée selon les exigences de chaque marché et de chaque client.",
+  p1_code:"WHOLE ROUND",p1_t:"Crabe entier congelé",p1_d:"Crabe bleu entier, congelé rapidement juste après la pêche pour préserver sa saveur et sa texture.",p1_tag:"Congelé",
+  p2_code:"HALF CUT",p2_t:"Crabe coupé en deux",p2_d:"Crabe nettoyé et coupé en deux moitiés, prêt à cuisiner. Très demandé par la restauration en Asie.",p2_tag:"Découpé",
+  p3_code:"CLEANED",p3_t:"Crabe entier nettoyé",p3_d:"Carapace retirée, branchies et viscères éliminés : un produit propre, pratique et prêt à l'emploi.",p3_tag:"Nettoyé",
+  p4_code:"COOKED",p4_t:"Crabe cuit congelé",p4_d:"Crabe cuit à la vapeur puis congelé, idéal pour la distribution et la restauration rapide.",p4_tag:"Cuit",
+  p5_code:"CRAB MEAT",p5_t:"Chair de crabe",p5_d:"Chair décortiquée à la main, crue ou cuite, conditionnée en barquettes ou sachets.",p5_tag:"Décortiqué",
+  p6_code:"CLAWS",p6_t:"Pinces de crabe",p6_d:"Pinces sélectionnées par calibre, pour la transformation et les plats à forte valeur ajoutée.",p6_tag:"Premium",
+  spec_k:"Spécifications",spec_t:"Fiche technique produit",
+  spec_p:"Toutes les informations dont nos acheteurs ont besoin pour passer commande.",
+  spec_species:"Crabe bleu nageur de Méditerranée — sauvage",
+  spec_sizes:"Calibres disponibles (pièce)",
+  sp1_k:"Espèce",sp1_v:"Portunus segnis — crabe bleu nageur",
+  sp2_k:"Origine",sp2_v:"Tunisie — Méditerranée, pêche sauvage",
+  sp3_k:"Présentations",sp3_v:"Entier · Coupé en deux · Nettoyé · Cuit · Chair · Pinces",
+  sp4_k:"Conditionnement",sp4_v:"Carton master 8 kg (2 × 4 kg) ou 12 kg (3 × 4 kg) — personnalisable",
+  sp5_k:"Congélation & stockage",sp5_v:"Congélation rapide, stockage à −18 °C ou moins",
+  sp6_k:"Transport",sp6_v:"Conteneurs frigorifiques 20' / 40' — envois aériens sur demande",
+  sp7_k:"Conditions de vente",sp7_v:"FOB · CFR · CIF — à convenir selon la destination",
+  spec_note:"Calibres, emballages et étiquetage (marque privée) adaptables à votre cahier des charges.",
+  mk_k:"Nos marchés",mk_t:"Du port tunisien aux tables du monde",
+  mk_p:"Nous accompagnons importateurs, distributeurs et transformateurs sur les principaux marchés du crabe bleu.",
+  m1_f:"🇰🇷 🇻🇳 🇨🇳",m1_t:"Asie",m1_d:"Corée du Sud, Vietnam, Chine et Asie du Sud-Est : crabe entier, coupé et chair.",
+  m2_f:"🇺🇸 🇨🇦",m2_t:"Amérique du Nord",m2_d:"États-Unis et Canada : chair de crabe, crabe nettoyé et cuit.",
+  m3_f:"🇪🇺",m3_t:"Europe",m3_d:"Italie, Espagne, France et autres : crabe frais, vivant et congelé.",
+  m4_f:"🇦🇪 🇸🇦",m4_t:"Moyen-Orient",m4_d:"Pays du Golfe : produits congelés pour la distribution et l'hôtellerie.",
+  foot_p:"Transformation et exportation de crabe bleu de Tunisie (Portunus segnis), avec rigueur, fraîcheur et transparence."
+});
+Object.assign(T.en,{
+  brand_sub:"Tunisian Blue Crab",
+  nav_specs:"Specifications",nav_markets:"Markets",
+  hero_tag:"Tunisian Blue Crab · Portunus segnis",
+  hero_title:"Mediterranean blue crab, <span>delivered worldwide</span>",
+  hero_lead:"Delights of the Sea selects, processes and exports wild blue swimming crab from the Tunisian coast — whole, cut, cooked or as crab meat — with strict cold-chain control and international standards.",
+  hl3_t:"Container export",hl3_d:"Reefer container shipping to Asia, the Americas, Europe and the Middle East.",
+  about_badge:"Wild crab · Tunisian coast",
+  about_p1:"Delights of the Sea is a Tunisian company specialised in processing and exporting blue swimming crab (Portunus segnis). We work with local fishermen to offer our international partners a wild, healthy and carefully selected product.",
+  prod_t:"Blue crab in every form",
+  prod_p:"A complete range of frozen and fresh products, prepared to the requirements of each market and each customer.",
+  p1_code:"WHOLE ROUND",p1_t:"Frozen whole round crab",p1_d:"Whole blue crab, quick-frozen right after the catch to preserve flavour and texture.",p1_tag:"Frozen",
+  p2_code:"HALF CUT",p2_t:"Half-cut crab",p2_d:"Cleaned crab cut into two halves, ready to cook. Highly demanded by food service in Asia.",p2_tag:"Cut",
+  p3_code:"CLEANED",p3_t:"Whole cleaned crab",p3_d:"Top shell removed, gills and viscera cleaned: a neat, convenient, ready-to-use product.",p3_tag:"Cleaned",
+  p4_code:"COOKED",p4_t:"Frozen cooked crab",p4_d:"Steam-cooked then frozen crab, ideal for retail and quick-service restaurants.",p4_tag:"Cooked",
+  p5_code:"CRAB MEAT",p5_t:"Crab meat",p5_d:"Hand-picked crab meat, raw or cooked, packed in trays or pouches.",p5_tag:"Picked",
+  p6_code:"CLAWS",p6_t:"Crab claws",p6_d:"Claws graded by size, for processing and high-value dishes.",p6_tag:"Premium",
+  spec_k:"Specifications",spec_t:"Product specification sheet",
+  spec_p:"All the information our buyers need to place an order.",
+  spec_species:"Mediterranean blue swimming crab — wild caught",
+  spec_sizes:"Available sizes (per piece)",
+  sp1_k:"Species",sp1_v:"Portunus segnis — blue swimming crab",
+  sp2_k:"Origin",sp2_v:"Tunisia — Mediterranean, wild caught",
+  sp3_k:"Product forms",sp3_v:"Whole round · Half cut · Cleaned · Cooked · Meat · Claws",
+  sp4_k:"Packaging",sp4_v:"8 kg master carton (2 × 4 kg) or 12 kg (3 × 4 kg) — customisable",
+  sp5_k:"Freezing & storage",sp5_v:"Quick frozen, stored at −18 °C or below",
+  sp6_k:"Shipping",sp6_v:"20' / 40' reefer containers — air freight on request",
+  sp7_k:"Trade terms",sp7_v:"FOB · CFR · CIF — to be agreed per destination",
+  spec_note:"Sizes, packaging and labelling (private label) can be adapted to your specifications.",
+  mk_k:"Our markets",mk_t:"From Tunisian ports to tables worldwide",
+  mk_p:"We support importers, distributors and processors in the main blue crab markets.",
+  m1_f:"🇰🇷 🇻🇳 🇨🇳",m1_t:"Asia",m1_d:"South Korea, Vietnam, China and Southeast Asia: whole, cut crab and crab meat.",
+  m2_f:"🇺🇸 🇨🇦",m2_t:"North America",m2_d:"United States and Canada: crab meat, cleaned and cooked crab.",
+  m3_f:"🇪🇺",m3_t:"Europe",m3_d:"Italy, Spain, France and more: fresh, live and frozen crab.",
+  m4_f:"🇦🇪 🇸🇦",m4_t:"Middle East",m4_d:"Gulf countries: frozen products for retail and hospitality.",
+  foot_p:"Processing and export of Tunisian blue crab (Portunus segnis), with rigour, freshness and transparency."
+});
+Object.assign(T.ar,{
+  brand_sub:"السلطعون الأزرق التونسي",
+  nav_specs:"المواصفات",nav_markets:"الأسواق",
+  hero_tag:"السلطعون الأزرق التونسي · Portunus segnis",
+  hero_title:"السلطعون الأزرق المتوسطي <span>إلى كل العالم</span>",
+  hero_lead:"تنتقي Delights of the Sea السلطعون الأزرق البري من السواحل التونسية وتحوّله وتصدّره — كاملاً أو مقطّعاً أو مطبوخاً أو لحماً — مع التزام صارم بسلسلة التبريد وبالمعايير الدولية.",
+  hl3_t:"تصدير بالحاويات",hl3_d:"شحن في حاويات مبرّدة نحو آسيا وأمريكا وأوروبا والشرق الأوسط.",
+  about_badge:"سلطعون بري · السواحل التونسية",
+  about_p1:"Delights of the Sea شركة تونسية متخصصة في تحويل وتصدير السلطعون الأزرق السبّاح (Portunus segnis). نعمل مع الصيادين المحليين لنقدّم لشركائنا الدوليين منتجاً برّياً وصحياً ومنتقى بعناية.",
+  prod_t:"السلطعون الأزرق بكل أشكاله",
+  prod_p:"تشكيلة كاملة من المنتجات المجمّدة والطازجة، تُحضَّر حسب متطلبات كل سوق وكل حريف.",
+  p1_code:"WHOLE ROUND",p1_t:"سلطعون كامل مجمّد",p1_d:"سلطعون أزرق كامل، يُجمَّد بسرعة مباشرة بعد الصيد للحفاظ على نكهته وقوامه.",p1_tag:"مجمّد",
+  p2_code:"HALF CUT",p2_t:"سلطعون مقسوم إلى نصفين",p2_d:"سلطعون منظَّف ومقسوم إلى نصفين، جاهز للطبخ. مطلوب بكثرة في مطاعم آسيا.",p2_tag:"مقطّع",
+  p3_code:"CLEANED",p3_t:"سلطعون كامل منظَّف",p3_d:"منزوع الصدفة العلوية والخياشيم والأحشاء: منتج نظيف وعملي وجاهز للاستعمال.",p3_tag:"منظَّف",
+  p4_code:"COOKED",p4_t:"سلطعون مطبوخ مجمّد",p4_d:"سلطعون مطبوخ بالبخار ثم مجمّد، مثالي للتوزيع والمطاعم.",p4_tag:"مطبوخ",
+  p5_code:"CRAB MEAT",p5_t:"لحم السلطعون",p5_d:"لحم مستخرج يدوياً، نيء أو مطبوخ، معبّأ في علب أو أكياس.",p5_tag:"مقشّر",
+  p6_code:"CLAWS",p6_t:"مخالب السلطعون",p6_d:"مخالب مفروزة حسب الحجم، للتحويل وللأطباق ذات القيمة العالية.",p6_tag:"ممتاز",
+  spec_k:"المواصفات",spec_t:"البطاقة الفنية للمنتج",
+  spec_p:"كل المعلومات التي يحتاجها المشترون لتقديم طلبياتهم.",
+  spec_species:"السلطعون الأزرق السبّاح المتوسطي — صيد بري",
+  spec_sizes:"الأحجام المتوفرة (للقطعة)",
+  sp1_k:"النوع",sp1_v:"Portunus segnis — السلطعون الأزرق السبّاح",
+  sp2_k:"المنشأ",sp2_v:"تونس — البحر الأبيض المتوسط، صيد بري",
+  sp3_k:"أشكال المنتج",sp3_v:"كامل · نصفين · منظَّف · مطبوخ · لحم · مخالب",
+  sp4_k:"التعليب",sp4_v:"كرتونة رئيسية 8 كغ (2 × 4 كغ) أو 12 كغ (3 × 4 كغ) — قابلة للتخصيص",
+  sp5_k:"التجميد والتخزين",sp5_v:"تجميد سريع، وتخزين في −18 °م أو أقل",
+  sp6_k:"الشحن",sp6_v:"حاويات مبرّدة 20 / 40 قدماً — شحن جوي عند الطلب",
+  sp7_k:"شروط البيع",sp7_v:"FOB · CFR · CIF — حسب الوجهة وبالاتفاق",
+  spec_note:"يمكن تكييف الأحجام والتعليب والملصقات (علامة الحريف الخاصة) حسب كرّاس شروطك.",
+  mk_k:"أسواقنا",mk_t:"من الموانئ التونسية إلى موائد العالم",
+  mk_p:"نرافق المورّدين والموزّعين والمحوّلين في أهم أسواق السلطعون الأزرق.",
+  m1_f:"🇰🇷 🇻🇳 🇨🇳",m1_t:"آسيا",m1_d:"كوريا الجنوبية وفيتنام والصين وجنوب شرق آسيا: سلطعون كامل ومقطّع ولحم.",
+  m2_f:"🇺🇸 🇨🇦",m2_t:"أمريكا الشمالية",m2_d:"الولايات المتحدة وكندا: لحم السلطعون والسلطعون المنظَّف والمطبوخ.",
+  m3_f:"🇪🇺",m3_t:"أوروبا",m3_d:"إيطاليا وإسبانيا وفرنسا وغيرها: سلطعون طازج وحيّ ومجمّد.",
+  m4_f:"🇦🇪 🇸🇦",m4_t:"الشرق الأوسط",m4_d:"دول الخليج: منتجات مجمّدة للتوزيع والفنادق.",
+  foot_p:"تحويل وتصدير السلطعون الأزرق التونسي (Portunus segnis)، بدقة وطزاجة وشفافية."
+});
+
 let current = "fr";
 function setLang(lang){
   if(!T[lang]) lang = "fr";
@@ -735,7 +937,7 @@ function setLang(lang){
   document.querySelectorAll("[data-i18n]").forEach(el=>{ const k = el.dataset.i18n; if(d[k]) el.textContent = d[k]; });
   document.querySelectorAll("[data-i18n-html]").forEach(el=>{ const k = el.dataset.i18nHtml; if(d[k]) el.innerHTML = d[k]; });
   document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("active", b.dataset.lang === lang));
-  document.title = lang === "ar" ? "Delights of the Sea — تصدير السلطعون" : lang === "en" ? "Delights of the Sea — Crab Export" : "Delights of the Sea — Exportation de crabes";
+  document.title = lang === "ar" ? "Delights of the Sea — تصدير السلطعون الأزرق التونسي" : lang === "en" ? "Delights of the Sea — Tunisian Blue Crab Exporter" : "Delights of the Sea — Exportateur de crabe bleu de Tunisie";
   try{ localStorage.setItem("dots_lang", lang); }catch(e){}
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
